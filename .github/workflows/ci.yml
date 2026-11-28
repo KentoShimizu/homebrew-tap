@@ -24,6 +24,11 @@ jobs:
           rm -rf "$tap"
           ln -s "$GITHUB_WORKSPACE" "$tap"
 
+      # Homebrew refuses formulae from untrusted taps. Users trust this one by
+      # installing it by its full name; the checks load it before that.
+      - name: Trust the formula
+        run: brew trust --formula kentoshimizu/tap/zanei
+
       - name: Audit
         run: brew audit --strict --online kentoshimizu/tap/zanei
 
