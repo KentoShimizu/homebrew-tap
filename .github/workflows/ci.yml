@@ -32,8 +32,11 @@ jobs:
       - name: Audit
         run: brew audit --strict --online kentoshimizu/tap/zanei
 
+      # post_install registers Zanei.app with LaunchServices. On the hosted runner
+      # image since 2026-11, lsregister cannot reach LaunchServices (-10822) for
+      # any bundle, including 0.7.0, so the step is skipped here.
       - name: Install
-        run: brew install kentoshimizu/tap/zanei
+        run: brew install --skip-post-install kentoshimizu/tap/zanei
 
       - name: Test
         run: brew test kentoshimizu/tap/zanei
