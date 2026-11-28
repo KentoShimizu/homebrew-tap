@@ -1,8 +1,8 @@
 class Zanei < Formula
   desc "Local activity timeline for people and AI agents"
   homepage "https://github.com/KentoShimizu/zanei"
-  url "https://github.com/KentoShimizu/zanei/releases/download/v0.7.0/zanei-0.7.0-macos-universal.tar.gz"
-  sha256 "4efa779a94f69572dc204c4ad178b6c8ac5d00671ed046e93332e0d04f0e88ba"
+  url "https://github.com/KentoShimizu/zanei/releases/download/v0.8.0/zanei-0.8.0-macos-universal.tar.gz"
+  sha256 "00d1ea949262758fd918a66f1dccfdbbb9896832339c8f6a06404240bef16fcf"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
